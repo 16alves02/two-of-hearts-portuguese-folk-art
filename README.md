@@ -74,8 +74,18 @@ By reinterpreting these traditional motifs in a playing card, this project explo
 - **Assignment:** Practical Assignment 1 - Vector Illustration
 - **Project brief:** *A Dar Cartas*
 - **Software:** Affinity
-- **Submission dates:** 27 October 2026 (EST)
+- **Submission date:** 27 October 2026
 
 ---
+
+## Decisions worth noting
+
+- **AI as reference, not as the work:** generated concepts were used only to explore composition; the final card is my own vector illustration in Affinity, and the prompt is documented above for transparency.
+- **One visual language, both sides:** the back pattern reuses the front's motifs and palette so the card reads as a single designed object, not two unrelated images.
+- **Heritage first:** symbols, birds and floral ornaments come from Lenços de Namorados research, not from generic romantic clip art.
+
+---
+
+Leonardo Alves · [@16alves02](https://github.com/16alves02) · [Portfolio](https://16alves02.pages.dev/)
 
 *An academic project exploring Portuguese folk art, romantic symbolism, and vector illustration.*
